@@ -81,6 +81,13 @@
 			"identifier": "Element",
 			"slug": "element"
 		},
+		"VO1XbvfGeLG6hW2g5DDz": {
+			"base": "Button",
+			"className": "s-button",
+			"id": "VO1XbvfGeLG6hW2g5DDz",
+			"identifier": "Button",
+			"slug": "button"
+		},
 		"board_055ca5cd70d2abb4f7": {
 			"base": "Projects $ProjectId",
 			"className": "s-projects-project-id",
@@ -447,10 +454,10 @@
 		},
 		"el_6c09550f9ec840b4e4": {
 			"base": "button",
-			"className": "s-button",
+			"className": "s-button-2",
 			"id": "el_6c09550f9ec840b4e4",
-			"identifier": "Button",
-			"slug": "button"
+			"identifier": "Button2",
+			"slug": "button-2"
 		},
 		"el_6c99bb112c8486b25e": {
 			"base": "div",
@@ -783,10 +790,10 @@
 		},
 		"el_f7bda879eea14ea329": {
 			"base": "button",
-			"className": "s-button-2",
+			"className": "s-button-3",
 			"id": "el_f7bda879eea14ea329",
-			"identifier": "Button2",
-			"slug": "button-2"
+			"identifier": "Button3",
+			"slug": "button-3"
 		},
 		"el_f991f62506adc73a85": {
 			"base": "h2",

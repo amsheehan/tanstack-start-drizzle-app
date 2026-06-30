@@ -104,7 +104,7 @@ export function ProjectsNewBoardGen() {
 							/>
 						</div>
 						<button
-							className={styles["s-button-2"]}
+							className={styles["s-button-3"]}
 							data-node-id="el_f7bda879eea14ea329"
 							type={"submit"}
 						>

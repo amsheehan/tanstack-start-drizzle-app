@@ -70,7 +70,7 @@ export function UsersNewBoardGen() {
 							/>
 						</div>
 						<button
-							className={styles["s-button"]}
+							className={styles["s-button-2"]}
 							data-node-id="el_6c09550f9ec840b4e4"
 							type={"submit"}
 						>
