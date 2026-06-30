@@ -10,7 +10,9 @@
 				"elementType": "div",
 				"frame": null,
 				"hidden": false,
-				"inputs": {},
+				"inputs": {
+					"textContent": ""
+				},
 				"name": "Element",
 				"parentId": "el_c8887c7dda952a0955",
 				"rootId": "root",
@@ -21,6 +23,33 @@
 					"background-color": "#e9e9e6",
 					"height": "100px",
 					"width": "100px"
+				}
+			},
+			"type": "Element"
+		},
+		{
+			"id": "VO1XbvfGeLG6hW2g5DDz",
+			"properties": {
+				"actions": [],
+				"attrs": [],
+				"childIds": [],
+				"dataBindings": [],
+				"elementType": "button",
+				"frame": null,
+				"hidden": false,
+				"inputs": {
+					"textContent": "Button"
+				},
+				"name": "Button",
+				"parentId": "board_a306542f26d32224f0",
+				"rootId": "root",
+				"schemaVersion": 1,
+				"scratch": false,
+				"styleBindings": {},
+				"styles": {
+					"height": "40px",
+					"padding": "8px 16px",
+					"width": "120px"
 				}
 			},
 			"type": "Element"
@@ -335,7 +364,11 @@
 				"actions": [],
 				"artboardRole": "page",
 				"attrs": [],
-				"childIds": ["el_53d377dd517c0afa5b", "el_c8887c7dda952a0955"],
+				"childIds": [
+					"el_53d377dd517c0afa5b",
+					"el_c8887c7dda952a0955",
+					"VO1XbvfGeLG6hW2g5DDz"
+				],
 				"dataBindings": [],
 				"elementType": "div",
 				"frame": {

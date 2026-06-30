@@ -28,6 +28,12 @@ export function HomeBoardGen() {
 					{"Welcome Home!!!"}
 				</h3>
 			</div>
+			<button
+				className={styles["s-button"]}
+				data-node-id="VO1XbvfGeLG6hW2g5DDz"
+			>
+				{"Button"}
+			</button>
 		</div>
 	);
 }

@@ -44,6 +44,12 @@
 	width: 880px;
 }
 
+.s-button {
+	height: 40px;
+	padding: 8px 16px;
+	width: 120px;
+}
+
 .s-home {
 	background-color: #ffffff;
 	height: 982px;
